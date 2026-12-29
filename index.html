@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing — Minimal SaaS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="pricing-section">
+      <header class="pricing-header">
+        <h1>Simple, transparent pricing</h1>
+        <p class="subtitle">
+          Start free and scale as your team grows. No hidden fees, cancel
+          anytime.
+        </p>
+
+        <div class="billing-toggle">
+          <span id="monthlyLabel" class="toggle-label active">Monthly</span>
+          <button
+            id="billingSwitch"
+            class="switch"
+            type="button"
+            role="switch"
+            aria-checked="false"
+            aria-label="Toggle between monthly and yearly billing"
+          >
+            <span class="switch-thumb"></span>
+          </button>
+          <span id="yearlyLabel" class="toggle-label">
+            Yearly <span class="save-badge">Save 20%</span>
+          </span>
+        </div>
+      </header>
+
+      <section class="pricing-grid" aria-label="Pricing plans">
+        <!-- Starter Card -->
+        <article class="card">
+          <div class="card-header">
+            <h2>Starter</h2>
+            <p class="card-desc">
+              Essential tools for individuals and small side projects.
+            </p>
+          </div>
+
+          <div class="price-wrapper">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="19" data-yearly="15">19</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+
+          <ul class="features">
+            <li>Up to 3 active projects</li>
+            <li>5 GB cloud storage</li>
+            <li>Basic analytics dashboard</li>
+            <li>Email support</li>
+          </ul>
+
+          <button class="btn btn-outline" data-plan="Starter">
+            Get Started <span class="arrow">→</span>
+          </button>
+        </article>
+
+        <article class="card card-popular">
+          <span class="popular-badge">Most Popular</span>
+
+          <div class="card-header">
+            <h2>Pro</h2>
+            <p class="card-desc">
+              Everything growing teams need to ship faster together.
+            </p>
+          </div>
+
+          <div class="price-wrapper">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="49" data-yearly="39">49</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+
+          <ul class="features">
+            <li>Unlimited active projects</li>
+            <li>100 GB cloud storage</li>
+            <li>Advanced analytics &amp; exports</li>
+            <li>Priority chat &amp; email support</li>
+            <li>Custom domains &amp; branding</li>
+          </ul>
+
+          <button class="btn btn-solid" data-plan="Pro">
+            Start Free Trial <span class="arrow">→</span>
+          </button>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <h2>Enterprise</h2>
+            <p class="card-desc">
+              Dedicated infrastructure, security, and tailored support.
+            </p>
+          </div>
+
+          <div class="price-wrapper">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="129" data-yearly="99">129</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+
+          <ul class="features">
+            <li>Unlimited projects &amp; seats</li>
+            <li>1 TB encrypted storage</li>
+            <li>SSO &amp; audit logs</li>
+            <li>Dedicated account manager</li>
+            <li>99.99% uptime SLA</li>
+          </ul>
+
+          <button class="btn btn-outline" data-plan="Enterprise">
+            Contact Sales <span class="arrow">→</span>
+          </button>
+        </article>
+      </section>
+
+      <section class="faq-section" aria-label="Frequently asked questions">
+        <h2 class="faq-title">Frequently asked questions</h2>
+
+        <div class="faq-list">
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I change my plan or cancel anytime?</span>
+              <svg
+                class="faq-chevron"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                Yes, you can upgrade, downgrade, or cancel your subscription at
+                any time from your billing dashboard. Changes take effect
+                immediately and are prorated automatically.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How does the 20% yearly discount work?</span>
+              <svg
+                class="faq-chevron"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner">
+                When you switch to yearly billing, you pay once per year upfront
+                and receive roughly 20% off the standard monthly rate across
+                Starter, Pro, and Enterprise plans.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
